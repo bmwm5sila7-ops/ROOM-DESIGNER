@@ -1,0 +1,6 @@
+{
+  "name": "ROOM DESIGNER",
+  "description": "Interaktiv 3D xona va interyer loyihalash veb-ilovasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
